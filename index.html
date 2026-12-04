@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>人脑分区 · Human Brain Atlas</title>
+<link rel="icon" href="data:," />
+<meta name="description" content="可交互 3D 人脑分区模型：额叶、顶叶、颞叶、枕叶、小脑与脑干。" />
+<link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+<canvas id="stage"></canvas>
+
+<header class="hud hud-top">
+  <div class="brand">
+    <span class="mark"></span>
+    <h1>人脑分区</h1>
+  </div>
+  <p class="sub">HUMAN&nbsp;BRAIN&nbsp;/&nbsp;3D&nbsp;ATLAS</p>
+</header>
+
+<nav class="hud panel-list" id="regionList" aria-label="脑区列表"></nav>
+
+<section class="hud panel-info" id="infoPanel">
+  <div class="info-head">
+    <span class="info-idx" id="infoIdx">00</span>
+    <div>
+      <h2 id="infoZh">选择一个脑区</h2>
+      <p id="infoEn">SELECT A REGION</p>
+    </div>
+  </div>
+  <p class="info-pos" id="infoPos">六个分区 · 点击查看</p>
+  <p class="info-desc" id="infoDesc">拖拽旋转模型，滚轮缩放。点击模型上的色块，或点击左下角编号，查看该区的解剖位置与主要功能。</p>
+</section>
+
+<div class="hud hud-tools">
+  <button type="button" id="btnAuto" class="tool is-on">自动旋转</button>
+  <button type="button" id="btnReset" class="tool">重置视角</button>
+</div>
+
+<p class="hud hud-hint">拖拽旋转 · 滚轮缩放 · 点击选区</p>
+
+<script type="module" src="./app.js"></script>
+
+<!-- 百度统计：把 YOUR_BAIDU_SITE_ID 换成 tongji.baidu.com 里该站点的 ID -->
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?YOUR_BAIDU_SITE_ID";
+  var s = document.getElementsByTagName("script")[0];
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
